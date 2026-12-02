@@ -1,14 +1,5 @@
 # Touden — Videojuego Relajante 2D (Metroidvania Lite)
 
-Plataforma interactiva de videojuego relajante en 2D ejecutado de forma **100% offline** para PC (Windows), con mecánicas de exploración, gestión de inventario apilable, sistema de cocina y guardado local en campamentos sin latencia de red.
-
-* **Equipo:** Touden
-* **Integrantes:** Anthony Hernández Gamiño · Silvano Joset Valdivia Franco
-* **Institución:** Universidad de Guadalajara — Centro Universitario de Los Altos (CUALTOS)
-* **Docente:** Miguel Ángel Sanabria Valdez
-* **Versión actual:** `v1.0 candidata` (Diciembre 2026)
-
----
 
 ## 🏗️ Arquitectura y Stack Tecnológico
 
