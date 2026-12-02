@@ -1,7 +1,6 @@
 # Touden — Videojuego Relajante 2D (Metroidvania Lite)
 
-
-## 🏗️ Arquitectura y Stack Tecnológico
+##Arquitectura y Stack Tecnológico
 
 El sistema implementa una **arquitectura en 3 capas desacopladas** mediante señales internas de GDScript (`Observer`) y una capa única de acceso a datos (`Repository`):
 
@@ -18,7 +17,7 @@ El sistema implementa una **arquitectura en 3 capas desacopladas** mediante señ
 
 ---
 
-## 📂 Estructura del Repositorio
+##Estructura del Repositorio
 
 ```text
 Proyecto-modular/
